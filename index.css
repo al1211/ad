@@ -1,0 +1,347 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+.header{
+    position: sticky;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px 30px;
+    height: 12vh;
+    background-color: white;
+    border-bottom: 1px solid gray;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    gap:20px;
+    list-style-type: none;
+}
+.logo{
+    width: 33%;
+}
+.navbar{
+    width: 50%;
+}
+.menu{
+    width: 22%;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+
+}
+.logo-img{
+    width: 72%;
+    height: 30%;
+}
+.links a:hover{
+    cursor: pointer;
+    font-weight: bold;
+
+}
+.menu-icon{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+  background-image:linear-gradient(to bottom, rgba(43, 43, 43, 0.769), rgba(31, 31, 31, 0.726)), url("photo-1454165804606-c3d57bc86b40.jpeg")  ;
+  width: 100vw;
+  height: 88vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+
+}
+.menu-click{
+    border: none;
+}
+.paragraps{
+    position: absolute;
+    bottom: 20%;
+    left: 8%;
+}
+.first-paragraph{
+    color: white;
+    font-weight: 500;
+    font-size: 50px;
+}
+.second-paragraph{
+    color: white;
+    font-weight: 400;
+    font-size: 25px;
+}
+.get-instant-button{
+    background-color: blue;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 400px;
+    border:none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    padding: 30px;
+}
+
+.story{
+    background-color: white;
+    height: 52vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.stoty-paragraph{
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 500;
+    font-size: 25px;
+    padding: 0px 20%;
+    margin-bottom: 20px;
+
+}
+.story-button{
+    border: none;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 500;
+    background-color: white;
+    border-bottom: 1px solid gray;
+}
+.taxation{
+    background-color: #145886;
+    padding: 50px 150px;
+}
+.taxation-paragraph{
+    font-weight: 500;
+    font-size:2.2rem;
+    color: white;
+    margin-bottom: 100px;
+}
+.taxation-first{
+    background-color: white;
+    height: 50vh;
+    display: flex;
+    padding: 30px 20px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.taxation-content{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+.taxation-image{
+    width: 100%;
+    height: 100%;
+}
+.taxation-heading{
+    font-weight: bold;
+    font-size: 2rem;
+}
+.taxation-p{
+    font-size: large;
+    font-weight: 200;
+    color: gray;
+}
+
+.streamlined{
+    width: 65%;
+    display: flex;
+    margin: auto;
+    padding: 150px 0px;
+    flex-direction: column;
+}
+.streamlined-header-container{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.streamlined-paragraph{
+    font-size:2rem;
+    font-weight: 500;
+
+}
+.business-adviser-container{
+    width: 40%;
+    align-self: self-start;
+    margin-bottom: 120px;
+}
+.business-paragraph{
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.business-subparagraph{
+    font-size: 1rem;
+}
+.taxation-container{
+     width: 40%;
+    align-self: self-end;
+    margin-bottom: 120px;
+}
+.financial-capabilites{
+    background-color: #f7f7f7;
+    height: 50vh;
+    padding:100px 138px;
+    position: relative;
+}
+
+.financial-container{
+    width: 50%;
+}
+.financial-heading{
+    font-size: 2.7rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+.financial-button{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 33%;
+    display: flex;
+    align-items: center;
+    padding: 25px 25px;
+    background-color: #55b848;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    justify-content: space-between;
+}
+
+.finance-image{
+    height: 65vh;
+    overflow: hidden;
+}
+.finance-image>img{
+    object-fit: cover;
+    background-position: center;
+}
+.excellence-container{
+    height: 90vh;
+    background-color: white;
+    padding: 150px 148px;
+}
+
+.break-heading{
+    width: 50%;
+    
+}
+.excellence-heading{
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.excellence-card-container{
+    display: flex;
+}
+.card-1{
+    display: flex;
+    height: 37vh;
+    width: 20vw;
+    border-top:  1px solid rgba(128, 128, 128, 0.367);
+    border-bottom:  1px solid rgba(128, 128, 128, 0.367);
+    border-right:  1px solid rgba(128, 128, 128, 0.367);
+    justify-content: center;
+    flex-direction: column;
+    padding: 0px 24px;
+}
+.card-1>span>i{
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+.card-4>span>i{
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+.card-4{
+    display: flex;
+    height: 37vh;
+    width: 20vw;
+    border-top:  1px solid rgba(128, 128, 128, 0.367);
+    border-bottom:  1px solid rgba(128, 128, 128, 0.367);
+    justify-content: center;
+    flex-direction: column;
+    padding: 0px 24px; 
+}
+.grwoing-startup{
+    width: 100vw;
+    height: 80vh;
+    padding: 30px 0px;
+}
+.grwoing-container{
+    width: 83%;
+    height: 100%;
+    margin:auto;
+    display: flex;
+    align-items: flex-end;
+}
+.growing-1{
+    width: 60%;
+    height: 80%;
+    background-color: #55b848;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0px 20px;
+}
+
+.growing-heading{
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: white;
+    line-height: 1.3;
+    margin-bottom: 30px;
+}
+.grwoing-paragraph{
+    color: white;
+}
+.growing-2{
+    width: 40%;
+    height: 80%;
+    background-color: #145886;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 20px;
+}
+.testtimonials-words{
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+.growing-paragraph{
+   font-size: 1.3rem;
+   font-weight: 400;
+   color: white;
+   margin-bottom: 10px;
+}
+.insights{
+    height: 80vh;
+    background-color: white;
+}
